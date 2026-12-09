@@ -82,6 +82,32 @@ body {
     margin: 8px 4px;
 }
 
+.publication-links .button {
+    vertical-align: middle;
+}
+
+.publication-links .button.has-status {
+    height: auto;
+}
+
+.publication-links .button[aria-disabled="true"] {
+    cursor: default;
+    pointer-events: none;
+}
+
+.publication-links .button-label {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.2;
+}
+
+.publication-links .button-status {
+    margin-top: 0.15rem;
+    font-size: 0.75em;
+    font-weight: 400;
+}
+
 .dnerf {
   font-variant: small-caps;
 }
@@ -112,10 +138,32 @@ body {
   font-family: 'Inter', sans-serif;
 }
 
+.overview-caption {
+  max-width: 60rem;
+  margin: 1.5rem auto 0;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.overview-caption-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.overview-caption p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
 
 /* Publication Content Styling */
 .publication-title {
     font-family: 'Inter', sans-serif !important;
+    font-size: 2.5rem !important;
     font-weight: 800 !important;
     color: var(--text-primary) !important;
     margin-bottom: 2rem !important;
@@ -288,6 +336,36 @@ body {
   color: var(--text-secondary);
   margin-top: 1rem;
   font-weight: 500;
+}
+
+/* Experimental Results */
+.results-table {
+  overflow-x: auto;
+}
+
+.results-table > a {
+  display: block;
+  min-width: 1000px;
+}
+
+.results-caption {
+  max-width: 60rem;
+  margin: 1.25rem auto 0;
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: left;
+}
+
+.results-caption p {
+  margin: 0;
+}
+
+.results-caption .results-table-help {
+  margin-top: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  text-align: center;
 }
 
 /* Pagination and Misc Improvements */
@@ -609,7 +687,7 @@ code {
   }
   
   .publication-title {
-    font-size: 2.5rem !important;
+    font-size: 2.25rem !important;
     line-height: 1.2 !important;
     margin-bottom: 1.5rem !important;
   }
@@ -650,6 +728,14 @@ code {
   .teaser .hero-body {
     padding: 1rem;
   }
+
+  .overview-caption {
+    margin-top: 1.25rem;
+  }
+
+  .overview-caption p {
+    font-size: 1rem;
+  }
   
   .content.has-text-justified {
     font-size: 1rem;
@@ -658,7 +744,7 @@ code {
 
 @media screen and (max-width: 480px) {
   .publication-title {
-    font-size: 2rem !important;
+    font-size: 1.875rem !important;
   }
   
   .hero-body {
